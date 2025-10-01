@@ -11,3 +11,4 @@ taskmanager project for zippee
 5. Add JWT Token in Authorization in Bearer Token and hit http://localhost:8000/api/tasks/ with POST method and in body send {"title": "Sample Task", "description": "Do something"} to create task. To UPDATE AND DELETE hit same api ending with id of that instance with method PUT AND DELETE, http://localhost:8000/api/tasks/{id}/
 
 6. REST API is authenticated with JWT Token.
+7. Taskmanager project is ready.
